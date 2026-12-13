@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İlayda Uçan | Veri ve İş Analisti</title>
+<meta name="description" content="İlayda Uçan: yapay zekâ odaklı veri ve iş analisti adayı. Python, NLP, regresyon ve e-ticaret veri yönetimi projeleri.">
+<meta property="og:title" content="İlayda Uçan | Veri ve İş Analisti">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8fb;--ink:#35304a;--mute:#767089;--line:#ebe6f0;--card:#fff;--lav:#e9e5f2;--peach:#f3e6df;--mint:#e0ece6;--butter:#f3ecd5;--acc:#7a6aa8;--on:#35304a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17141f;--ink:#efebf7;--mute:#a49eb9;--line:#2b2739;--card:#1f1b2b;--lav:#322d4a;--peach:#443630;--mint:#27392f;--butter:#42402a;--acc:#b9a9ee;--on:#efebf7;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17141f;--ink:#efebf7;--mute:#a49eb9;--line:#2b2739;--card:#1f1b2b;--lav:#322d4a;--peach:#443630;--mint:#27392f;--butter:#42402a;--acc:#b9a9ee;--on:#efebf7;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "DM Sans",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+.cvbar{background:var(--butter);color:var(--on);font-size:.95rem}
+.cvbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;justify-content:center;padding-top:.6rem;padding-bottom:.6rem}
+.cvbar b{font-weight:700}
+.pill{display:inline-block;text-decoration:none;padding:.35rem .9rem;border-radius:99px;background:var(--card);color:var(--ink);border:1px solid var(--line);font-size:.9rem;font-weight:500}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1rem}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:700;text-decoration:none}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:.3rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0}
+.hero{padding:3rem 0 1.5rem;max-width:44rem}
+h1{font-size:clamp(2.6rem,7vw,4.4rem);font-weight:700;letter-spacing:-.02em}
+.role{font-size:1.25rem;margin:1rem 0 .9rem}
+.about{color:var(--mute);margin:0 0 1.5rem}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{display:inline-block;text-decoration:none;padding:.7rem 1.2rem;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 1rem "DM Sans",sans-serif;cursor:pointer}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding:2.2rem 0}
+h2{font-size:clamp(1.6rem,4vw,2.1rem);margin-bottom:.4rem}
+.sub{color:var(--mute);margin:0 0 1.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.card{border-radius:22px;padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;color:var(--on)}
+.card:nth-child(1){background:var(--lav)}.card:nth-child(2){background:var(--peach)}.card:nth-child(3){background:var(--mint)}.card:nth-child(4){background:var(--butter)}
+.card small{color:var(--mute);font-size:.85rem}
+.card h3{font-size:1.35rem}
+.card p{margin:0}
+.tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:.3rem}
+.tag{font-size:.8rem;padding:.12rem .6rem;border-radius:99px;background:rgba(255,255,255,.55);color:#4a4460;border:1px solid rgba(0,0,0,.06)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tag{background:rgba(255,255,255,.08);color:var(--on);border-color:rgba(255,255,255,.1)}}
+:root[data-theme="dark"] .tag{background:rgba(255,255,255,.08);color:var(--on);border-color:rgba(255,255,255,.1)}
+.card .btn{align-self:flex-start;padding:.5rem 1rem;font-size:.95rem}
+details{border-top:1px solid var(--line);padding:.9rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-weight:500;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary small{color:var(--mute);font-weight:400}
+summary::after{content:"+";color:var(--acc);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:.6rem 0 0;max-width:46rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.chips .tag{background:var(--card);border-color:var(--line);color:var(--ink);font-size:.88rem;padding:.2rem .75rem}
+.note{color:var(--mute);font-size:.95rem;max-width:46rem}
+.contact{background:var(--lav);border-radius:28px;padding:2.2rem 1.5rem;text-align:center;color:var(--on)}
+.contact .btns{justify-content:center;margin-top:1.1rem}
+footer{padding:1.5rem 0 2.5rem;color:var(--mute);font-size:.9rem;text-align:center}
+dialog{border:0;border-radius:26px;padding:0;width:min(600px,calc(100% - 1.5rem));max-height:calc(100% - 3rem);background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(40,30,70,.25)}
+dialog::backdrop{background:rgba(40,32,60,.4)}
+.dlg{padding:1.6rem}
+.dlg h3{font-size:1.6rem;margin:.2rem 0 1rem}
+.dlg h4{margin:1.1rem 0 .2rem;font-size:.95rem;color:var(--acc)}
+.dlg p{margin:0}
+.dlg .tags{margin:1.2rem 0}
+.dlg .tag{background:var(--lav);color:var(--on);border:0}
+.close{float:right;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:.3rem .8rem;font:inherit;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){dialog[open]{animation:in .25s ease-out}@keyframes in{from{opacity:0;translate:0 10px}}}
+.meta{color:var(--mute);font-size:.95rem;margin:.2rem 0 0}
+.abt{display:grid;grid-template-columns:1.3fr 1fr;gap:2.2rem}
+.abt p{margin:0 0 1rem;max-width:40rem}
+.focus{background:var(--lav);color:var(--on);border-radius:18px;padding:1rem 1.2rem}
+.path{list-style:none;margin:.6rem 0 0;padding:0 0 0 1.3rem;border-left:2px solid var(--line)}
+.path li{position:relative;margin-bottom:1.2rem}
+.path li::before{content:"";position:absolute;left:-1.78rem;top:.5rem;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.path b{display:block}.path span{color:var(--mute);font-size:.95rem}
+.job{border:1px solid var(--line);background:var(--card);border-radius:22px;padding:1.5rem;margin-bottom:1rem}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3rem 1rem}
+.job h3{font-size:1.35rem}
+.job h4{margin:1.1rem 0 .15rem;font-size:.95rem;color:var(--acc)}
+.job p{margin:0;max-width:46rem}
+.job .tags{margin-top:1.1rem}
+.job .tag{background:var(--lav);color:var(--on);border:0}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.box{border-radius:22px;padding:1.4rem;color:var(--on)}
+.box:nth-child(1){background:var(--mint)}.box:nth-child(2){background:var(--lav)}.box:nth-child(3){background:var(--peach)}
+.box h3{font-size:1.2rem;margin-bottom:.8rem}
+.item{padding:.75rem 0;border-top:1px solid rgba(128,128,128,.25)}
+.item:first-of-type{border-top:0;padding-top:0}
+.item b{display:block;font-weight:500}.item span{color:var(--mute);font-size:.92rem}
+.lv{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.lv em{font-style:normal;font-size:.82rem;padding:.1rem .6rem;border-radius:99px;background:rgba(255,255,255,.5);color:#4a4460}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lv em{background:rgba(255,255,255,.1);color:var(--on)}}
+:root[data-theme="dark"] .lv em{background:rgba(255,255,255,.1);color:var(--on)}
+.repos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.8rem}
+.repo{display:block;text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:1rem}
+.repo b{display:block;font:700 1.05rem Fraunces,Georgia,serif;margin-bottom:.2rem}.repo span{color:var(--mute);font-size:.9rem}
+.card .row{display:flex;flex-wrap:wrap;gap:.5rem}
+@media (max-width:760px){.abt{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="cvbar"><div class="wrap"><b data-en="Download my CV">CV’mi indir</b>
+<a class="pill cv-tr" href="#" target="_blank" rel="noopener" data-en="Turkish (PDF)">Türkçe (PDF)</a>
+<a class="pill cv-en" href="#" target="_blank" rel="noopener" data-en="English (PDF)">İngilizce (PDF)</a></div></div>
+<nav><div class="wrap"><a class="brand" href="#top">İlayda Uçan</a><button class="lang" id="lang" type="button" aria-label="Dil / Language">EN</button></div></nav>
+<main class="wrap" id="top">
+<div class="hero">
+<h1 data-en="Hi, I’m İlayda.">Merhaba, ben İlayda.</h1>
+<p class="role" data-en="Aspiring data and business analyst with an AI focus. I prepare data in Python, build models and turn results into business language.">Yapay zekâ odaklı veri ve iş analisti adayı. Python ile veriyi hazırlar, modeller kurar ve sonuçları iş diline çeviririm.</p>
+<p class="meta" data-en="Istanbul, open to remote work">İstanbul, uzaktan çalışmaya açığım</p>
+<div class="btns" style="margin-top:1.4rem"><a class="btn main" href="#projects" data-en="See my projects">Projelerime bak</a><a class="btn" href="#about" data-en="About me">Hakkımda</a><a class="btn" href="#contact" data-en="Contact">İletişim</a></div>
+</div>
+
+<section id="about">
+<h2 data-en="About me">Hakkımda</h2>
+<div class="abt">
+<div>
+<p data-en="I’m an honors student in Management Information Systems (GPA 3.37/4.00). In Python I work end to end: collecting, cleaning and validating data, exploratory analysis, regression and text classification models. I hold IBM and Google Analytics certificates.">Yönetim Bilişim Sistemleri onur öğrencisiyim (GNO 3,37/4,00). Python ile veriyi toplama, temizleme ve doğrulamadan keşifsel analize, regresyon ve metin sınıflandırma modellerine kadar uçtan uca çalışıyorum. IBM ve Google Analytics sertifikalarına sahibim.</p>
+<p data-en="Managing product data for 5 marketplaces in a live ERP showed me how directly data quality affects business. I pay attention to detail, work independently and explain findings to teams in clear language. In the PersonaSync team project I took on requirements analysis, project planning and backend work.">Canlı bir ERP ortamında 5 pazaryerinin ürün verisini yöneterek veri kalitesinin işe doğrudan etkisini gördüm. Detaylara dikkat eder, bağımsız çalışır ve bulguları ekiplere açık bir dille aktarırım. PersonaSync ekip projesinde gereksinim analizi, proje planlama ve backend tarafını üstlendim.</p>
+<p class="focus" data-en="My focus: turning a business need into data and a working AI solution. That is why I develop data analysis (Python, SQL, EDA), business analysis (requirements, project planning) and AI applications (NLP, automation) together.">Odağım: iş ihtiyacını veriye ve çalışan bir yapay zekâ çözümüne çevirmek. Bu yüzden veri analizini (Python, SQL, EDA), iş analizini (gereksinim analizi, proje planlama) ve yapay zekâ uygulamalarını (NLP, otomasyon) birlikte geliştiriyorum.</p>
+</div>
+<div>
+<h3 style="font-size:1.25rem" data-en="My career path">Kariyer yolum</h3>
+<ol class="path">
+<li><b data-en="Now">Şimdi</b><span data-en="Junior data or business analyst, remote or hybrid, while deepening SQL, reporting and data visualization.">Junior veri veya iş analisti olarak uzaktan ya da hibrit çalışmak; SQL, raporlama ve veri görselleştirmede derinleşmek.</span></li>
+<li><b data-en="Next">Sonraki adım</b><span data-en="Define requirements on AI projects, linking business teams and technical teams.">Yapay zekâ projelerinde iş birimleri ile teknik ekipler arasında köprü kurup gereksinimleri tanımlamak.</span></li>
+<li><b data-en="Goal: AI business analyst">Hedef: AI İş Analisti</b><span data-en="Match companies’ AI and automation solutions to business goals and measure them with data.">Şirketlerin yapay zekâ ve otomasyon çözümlerini iş hedefleriyle eşleştirmek ve veriyle ölçmek.</span></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 data-en="Projects">Projeler</h2>
+<div class="grid" id="grid" style="margin-top:1.2rem"></div>
+<h3 style="font-size:1.3rem;margin:2.2rem 0 .3rem" data-en="More work on GitHub">GitHub’daki diğer çalışmalar</h3>
+<div class="repos" id="repos" style="margin:1rem 0"></div>
+<a class="btn" href="https://github.com/Slippers3310?tab=repositories" target="_blank" rel="noopener" data-en="All repositories on GitHub">Tüm repolar GitHub’da</a>
+</section>
+
+<section id="experience">
+<h2 data-en="Experience">Deneyim</h2>
+<div id="jobs" style="margin-top:1.2rem"></div>
+</section>
+
+<section id="education">
+<h2 data-en="Education, certificates and languages">Eğitim, sertifikalar ve diller</h2>
+<div class="edu" style="margin-top:1.2rem">
+<div class="box"><h3 data-en="Education">Eğitim</h3>
+<div class="item"><b>Fenerbahçe Üniversitesi</b><span data-en="B.Sc. Management Information Systems (English)">Yönetim Bilişim Sistemleri, Lisans (İngilizce)</span></div>
+<div class="item"><b data-en="Honors student">Onur öğrencisi</b><span data-en="GPA 3.37/4.00">GNO 3,37/4,00</span></div></div>
+<div class="box"><h3 data-en="Certificates">Sertifikalar</h3>
+<div class="item"><b>Data Analytics Basics for Everyone (DA0100)</b><span data-en="IBM on edX, July 2024">IBM (edX), Temmuz 2024</span></div>
+<div class="item"><b>Google Analytics for Beginners</b><span data-en="Google Analytics Academy, valid through July 2027">Google Analytics Akademisi, Temmuz 2027’ye kadar geçerli</span></div></div>
+<div class="box"><h3 data-en="Languages">Diller</h3>
+<div class="item lv"><b data-en="Turkish">Türkçe</b><em data-en="Native">Ana dil</em></div>
+<div class="item lv"><b data-en="English">İngilizce</b><em>B2</em></div>
+<div class="item lv"><b data-en="French">Fransızca</b><em>B1</em></div>
+<div class="item lv"><b data-en="German">Almanca</b><em>A2</em></div></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2 data-en="Let’s talk about data.">Veri üzerine konuşalım.</h2>
+<div class="btns">
+<a class="btn main" href="mailto:ildya.ucna@gmail.com">ildya.ucna@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/ilayda-u%C3%A7an-31110726a/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/Slippers3310" target="_blank" rel="noopener">GitHub</a>
+<a class="btn cv-tr" href="#" target="_blank" rel="noopener" data-en="CV (Turkish)">CV (Türkçe)</a>
+<a class="btn cv-en" href="#" target="_blank" rel="noopener" data-en="CV (English)">CV (İngilizce)</a>
+</div></div>
+</section>
+</main>
+
+<footer>© 2026 İlayda Uçan</footer>
+
+<dialog id="dlg" aria-labelledby="dt"><div class="dlg" id="dbody"></div></dialog>
+
+<script>
+(function(){
+var CV={tr:"cv/Ilayda_Ucan_CV_TR.pdf",en:"cv/Ilayda_Ucan_CV_EN.pdf"};
+var GH="https://github.com/Slippers3310/";
+var L=0;
+var UI={view:["Projeyi gör","View project"],close:["Kapat","Close"],why:["Neden yaptım","Why I did it"],what:["Ne yaptım","What I did"],res:["Sonuç","Result"],team:["Ekip içindeki rolüm","My role in the team"],gh:["GitHub’da aç","Open on GitHub"],tools:["Kullandıklarım","What I used"]};
+var P=[
+{k:["Python","Pandas","EDA","Regression"],all:["Python","Pandas","Scikit-learn","Seaborn","Matplotlib","EDA","Linear Regression","One-Hot Encoding","Outlier Detection","MAE","RMSE","R²"],gh:"Regression-and-Future-Engineering",
+ type:["Akademik proje","Academic project"],
+ t:["Sağlık masrafı tahmin modeli","Medical cost prediction model"],
+ s:["1.338 kişinin verisinden sigorta masrafını tahmin eden regresyon modeli.","A regression model that predicts insurance charges from 1,338 people’s data."],
+ why:["Yaş, sigara kullanımı ve vücut kitle indeksi gibi bilgilerin sağlık masrafını ne kadar etkilediğini görmek istedim.","I wanted to see how much age, smoking and body mass index affect medical charges."],
+ what:["Önce veriyi inceledim: eksik değer yok, yaş, BMI ve masraflarda aykırı değerler var. Sonra cinsiyet, sigara ve bölge gibi bilgileri sayıya çevirdim ve bir doğrusal regresyon modeli eğittim.","First I explored the data: no missing values, with outliers in age, BMI and charges. Then I turned sex, smoking and region into numbers and trained a linear regression model."],
+ res:["Ayırdığım %20’lik test verisinde model masrafı ortalama yaklaşık 4.181 $ hatayla tahmin etti. R² değeri 0,78: masraflardaki farkın yaklaşık %78’i modelle açıklanıyor.","On the 20% of data held out for testing, the model missed charges by about $4,181 on average. R² is 0.78: the model explains about 78% of the differences in charges."]},
+{k:["NLP","Python","NLTK","TF-IDF"],all:["Python","Pandas","NLTK","Scikit-learn","Regex","NLP","TF-IDF","Naive Bayes","Text Classification","Data Cleaning"],gh:"Ajet-NLP-Analysis",
+ type:["Bireysel proje","Individual project"],
+ t:["AJet şikayet analizi","AJet complaint analysis"],
+ s:["Müşteri şikayetlerini konusuna göre otomatik ayıran NLP modeli.","An NLP model that sorts customer complaints by topic automatically."],
+ why:["Şikayetler düz yazı olduğu için hangi konuda yoğunlaştıkları tek tek okumadan anlaşılmıyor. Bunu otomatik yapmak istedim.","Complaints are free text, so you can’t see which topics dominate without reading each one. I wanted to automate that."],
+ what:["Şikayetvar’daki 31 ham şikayeti kodla ayrıştırıp düzenli bir tabloya çevirdim. Türkçe metni temizledim (küçük harf, noktalama, gereksiz kelimeler) ve bir sınıflandırma modeli kurdum.","I parsed 31 raw complaints from Şikayetvar into a tidy table, cleaned the Turkish text (lowercase, punctuation, filler words) and built a classification model."],
+ res:["Model şikayetleri üç gruba ayırıyor: uçuş gecikmeleri, personel davranışı ve diğer sorunlar. Veri küçük (31 şikayet) ama yöntem daha büyük verilere uygulanabilir.","The model sorts complaints into flight delays, staff behavior and other issues. The dataset is small (31 complaints), but the method scales to larger data."]},
+{k:["FastAPI","PostgreSQL","React Native","Gemini API"],all:["FastAPI","PostgreSQL","SQLAlchemy","React Native","Expo","Docker","JWT","Google Gemini API","Requirements Analysis","Benchmarking","WBS","Gantt","PERT"],gh:"PersonaSync",
+ type:["Ekip projesi","Team project"],
+ t:["PersonaSync","PersonaSync"],
+ s:["Arkadaşlarımla geliştirdiğimiz, kişilik ve çalışma verisine göre kişiye özel öneri sunmayı hedefleyen yapay zekâ destekli verimlilik koçu uygulaması.","A mobile productivity coach we build as a team with my classmates, aiming to give personalized advice from personality and study data."],
+ why:["Hazır çalışma planları herkese aynı süreyi ve yöntemi önerdiği için çoğu kişide verimsiz kalıyor. PersonaSync, kişilik özelliklerine ve çalışma alışkanlıklarına göre farklı öneriler sunmayı amaçlıyor.","Ready-made study plans suggest the same duration and method to everyone, so they fail for many people. PersonaSync aims to give different advice based on personality and study habits."],
+ what:["Uygulama React Native (Expo) arayüzü, FastAPI backend’i ve PostgreSQL veritabanıyla çalışıyor; Docker ile paketlendi. Tasarım üç parçadan oluşuyor: Big Five kişilik testi, pomodoro çalışma takibi ve Google Gemini ile kişisel öneri ve haftalık rapor üretimi. Forest, Todoist, Notion ve Endel ile yaptığımız karşılaştırmada hiçbiri bu üçünü birlikte sunmuyor.","The app runs on a React Native (Expo) interface, a FastAPI backend and a PostgreSQL database, packaged with Docker. The design has three parts: a Big Five personality test, pomodoro study tracking, and personal advice and weekly reports generated with Google Gemini. In our comparison with Forest, Todoist, Notion and Endel, none offers all three together."],
+ team:["Backend ve analiz tarafında çalıştım: ihtiyaç analizini gereksinimlere çevirdim, işi WBS, Gantt ve PERT ile 5 aşamalı bir plana böldüm ve FastAPI ile PostgreSQL’de geliştirmeye katkı verdim. Projeyi herkes aynı ortamda çalıştırabilsin diye Docker ile kurduk; depoda adım adım kurulum rehberi var. Ekip arkadaşlarımla ortak bir kod tabanında ilerledik.","I worked on backend and analysis: I turned the needs analysis into requirements, split the work into a 5-phase plan with WBS, Gantt and PERT, and contributed to development in FastAPI and PostgreSQL. We set the project up with Docker so everyone runs the same environment, and the repo has a step-by-step setup guide. My classmates and I worked in a shared codebase."],
+ res:["Faz 1 tamamlandı (kayıt/giriş, JWT kimlik doğrulama, pomodoro API’leri, 3 adımlı onboarding), Faz 2 (pomodoro ve dashboard ekranları) devam ediyor. Gemini entegrasyonu, Big Five testi ve oyunlaştırma sonraki fazlarda planlı.","Phase 1 is complete (sign-up/login, JWT authentication, pomodoro APIs, 3-step onboarding) and Phase 2 (pomodoro and dashboard screens) is in progress. Gemini integration, the Big Five test and gamification are planned for later phases."]},
+{k:["Data Validation","ERP","Consistency","Reporting"],all:["Entegra ERP","Data Validation","Data Cleaning","Catalog Management","Barcode Matching","Stakeholder Coordination"],gh:null,
+ type:["İş deneyimi","Work experience"],
+ t:["Pazaryeri ürün verisi yönetimi","Marketplace product data management"],
+ s:["Aynı ürünün 5 satış sitesinde doğru görünmesini sağlayan veri çalışması.","Data work that keeps the same product correct across 5 sales sites."],
+ why:["Bir ürün Trendyol, Hepsiburada, N11, Pazarama ve idefix’te aynı anda satılırken fiyat, stok ve ürün bilgisi her yerde aynı ve doğru olmalı.","When one product is sold on Trendyol, Hepsiburada, N11, Pazarama and idefix at once, its price, stock and details must be correct and identical everywhere."],
+ what:["Entegra ERP üzerinden kategori, fiyat, stok ve katalog verilerini yönettim; barkod eşleştirme ve senkronizasyon yaptım. Günlük hata kayıtlarını inceleyip tekrar eden hataları ekiple çözdüm ve yapay zekâ destekli otomasyon önerdim.","Through Entegra ERP I managed category, price, stock and catalog data, matched barcodes and synchronized channels. I reviewed daily error logs, fixed recurring errors with the team and proposed AI-assisted automation."],
+ res:["5 pazaryerinde tutarlı ürün verisi ve tekrar eden listeleme hatalarına çözüm.","Consistent product data on 5 marketplaces and fixes for recurring listing errors."]}
+];
+var R=[
+["Applicant-Tracking-System-ATS-","Applicant Tracking System (ATS)","Özgeçmişlerin ATS anahtar kelime filtrelerine dayanıklılığını artıran proje.","A project that helps resumes survive ATS keyword filters.","Jupyter"],
+["Miuul-Flo-Projesi","FLO SQL analizi","FLO müşteri verisi (2020-2021, online ve mağaza) üzerinde SQL alıştırmaları.","SQL exercises on FLO omnichannel customer data (2020–2021).","SQL"],
+["python-al-t-rmalar-miuul","Python alıştırmaları","Miuul Yapay Zekâ Kampı Python çalışmaları.","Python work from the Miuul AI Bootcamp.","Jupyter"],
+["heart-disease","Heart disease","Kalp hastalığı veri seti üzerinde analiz defteri.","Notebook analyzing a heart disease dataset.","Jupyter"],
+["penguins","Penguins","Penguins veri seti üzerinde analiz defteri.","Notebook analyzing the penguins dataset.","Jupyter"],
+["goruntuIsleme","Görüntü işleme","Aygaz görüntü işleme çalışması.","Image processing work for Aygaz.","Jupyter"]
+];
+var E=[
+{r:["E-ticaret operasyon uzmanı","E-commerce operations specialist"],c:"Edip Saat, İstanbul",d:["Nisan – Ağustos 2026","April – August 2026"],
+ i:["Trendyol, Hepsiburada, N11, Pazarama ve idefix’te satılan ürünlerin verisini Entegra ERP üzerinden yönettim.","I managed the data of products sold on Trendyol, Hepsiburada, N11, Pazarama and idefix through Entegra ERP."],
+ g:[["Veri yönetimi","Data management","Kategori, fiyat, stok ve katalog verilerini yönetip 5 pazaryerinde ürün listelemelerinin doğru kalmasını sağladım.","I managed category, price, stock and catalog data and kept product listings accurate on 5 marketplaces."],
+ ["Doğrulama ve tutarlılık","Validation and consistency","Barkod entegrasyonu, ürün eşleştirme, katalog doğrulama ve senkronizasyon yürüterek tüm kanallarda veri tutarlılığını korudum.","I ran barcode integration, product matching, catalog validation and synchronization to keep data consistent across all channels."],
+ ["Analiz ve sorun çözme","Analysis and problem solving","Günlük stok, fiyat, katalog ve hata kayıtlarını analiz ederek tekrar eden listeleme hatalarını belirledim ve çözdüm.","I analyzed daily stock, price, catalog and error records to identify and resolve recurring listing errors."],
+ ["Koordinasyon ve iyileştirme","Coordination and improvement","Çözümleri ilgili ekiplerle koordine ettim ve tekrarlayan hataları azaltmak için yapay zekâ destekli otomasyon önerdim.","I coordinated fixes with the relevant teams and proposed AI-assisted automation to cut recurring errors."]],
+ t:["Entegra ERP","Data Validation","Catalog Management","Barcode Matching","Error Analysis","Stakeholder Coordination"]},
+{r:["Proje yönetimi stajyeri","Project management intern"],c:"SCA Social",d:["Temmuz – Ağustos 2025","July – August 2025"],
+ i:["Küçük ölçekli bir veri analizi projesinin başından sonuna içinde yer aldım.","I took part in a small-scale data analysis project from start to finish."],
+ g:[["Veri analizi","Data analysis","Veriyi işleyip modelledim ve bulguları belgeledim.","I processed and modeled the data and documented the findings."],
+ ["Raporlama","Reporting","Çalışmanın sonunda yazılı bir proje raporu teslim ettim.","I delivered a written project report at the end of the work."],
+ ["Veri güvenliği ve uyum","Data security and compliance","Bilgi hukuku eğitimimi uygulayarak proje çalışmalarını veri güvenliği ve KVKK standartlarına uygun tuttum.","I applied my information law training to keep the project in line with data security and KVKK standards."]],
+ t:["Data Analysis","Reporting","Documentation","KVKK"]}
+];
+var grid=document.getElementById("grid"),dlg=document.getElementById("dlg"),body=document.getElementById("dbody"),repos=document.getElementById("repos"),jobs=document.getElementById("jobs");
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function tags(a,box){a.forEach(function(x){box.appendChild(el("span","tag",x))})}
+function link(txt,url,cls){var a=el("a",cls,txt);a.href=url;a.target="_blank";a.rel="noopener";return a}
+function render(){
+ grid.textContent="";
+ P.forEach(function(p,i){
+  var c=el("article","card");
+  c.appendChild(el("small",0,p.type[L]));
+  c.appendChild(el("h3",0,p.t[L]));
+  c.appendChild(el("p",0,p.s[L]));
+  var row=el("div","row");
+  var b=el("button","btn",UI.view[L]);b.type="button";b.onclick=function(){openP(i)};
+  row.appendChild(b);
+  if(p.gh)row.appendChild(link("GitHub",GH+p.gh,"btn"));
+  c.appendChild(row);
+  var tg=el("div","tags");tags(p.k,tg);c.appendChild(tg);
+  grid.appendChild(c);
+ });
+ repos.textContent="";
+ R.forEach(function(r){
+  var a=link("",GH+r[0],"repo");
+  a.appendChild(el("b",0,r[1]));a.appendChild(el("span",0,r[L?3:2]+" ("+r[4]+")"));
+  repos.appendChild(a);
+ });
+ jobs.textContent="";
+ E.forEach(function(j){
+  var c=el("article","job"),h=el("div","jh");
+  h.appendChild(el("h3",0,j.r[L]));h.appendChild(el("span","meta",j.d[L]));
+  c.appendChild(h);c.appendChild(el("p","meta",j.c));
+  c.appendChild(el("p",0,j.i[L])).style.marginTop=".8rem";
+  j.g.forEach(function(g){c.appendChild(el("h4",0,g[L]));c.appendChild(el("p",0,g[L+2]))});
+  var tg=el("div","tags");tags(j.t,tg);c.appendChild(tg);
+  jobs.appendChild(c);
+ });
+}
+function openP(i){
+ var p=P[i];body.textContent="";
+ var x=el("button","close",UI.close[L]);x.type="button";x.onclick=function(){dlg.close()};
+ body.appendChild(x);
+ body.appendChild(el("small",0,p.type[L]));
+ var h=el("h3",0,p.t[L]);h.id="dt";body.appendChild(h);
+ ["why","what","team","res"].forEach(function(k){
+  if(!p[k])return;
+  body.appendChild(el("h4",0,UI[k][L]));body.appendChild(el("p",0,p[k][L]));
+ });
+ body.appendChild(el("h4",0,UI.tools[L]));
+ var tg=el("div","tags");tags(p.all,tg);body.appendChild(tg);
+ if(p.gh)body.appendChild(link(UI.gh[L],GH+p.gh,"btn main"));
+ dlg.showModal();
+}
+dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+var els=document.querySelectorAll("[data-en]");
+els.forEach(function(e){e.dataset.tr=e.textContent});
+document.querySelectorAll(".cv-tr").forEach(function(a){a.href=CV.tr});
+document.querySelectorAll(".cv-en").forEach(function(a){a.href=CV.en});
+var btn=document.getElementById("lang");
+btn.addEventListener("click",function(){
+ L=L?0:1;
+ els.forEach(function(e){e.textContent=L?e.dataset.en:e.dataset.tr});
+ document.documentElement.lang=L?"en":"tr";
+ btn.textContent=L?"TR":"EN";
+ document.title=L?"İlayda Uçan | Data and Business Analyst":"İlayda Uçan | Veri ve İş Analisti";
+ if(dlg.open)dlg.close();
+ render();
+});
+render();
+})();
+</script>
+
+</body>
+</html>
